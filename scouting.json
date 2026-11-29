@@ -1,88 +1,88 @@
 {
- "maj": "2026-11-29T14:59:58.914367+00:00",
+ "maj": "2026-11-29T16:10:25.043180+00:00",
  "statut": "ok",
  "compte": "SPACFR#EUW",
  "partie": {
-  "id": 8060594929,
-  "debut": 1795964334661,
+  "id": 8060671138,
+  "debut": 1795968572510,
   "file": 420
  },
- "champion": "Nocturne",
- "cle_champion": "Nocturne",
+ "champion": "Warwick",
+ "cle_champion": "Warwick",
  "rang": {
   "tier": "Or",
-  "division": "IV",
-  "lp": 0,
+  "division": "III",
+  "lp": 85,
   "winrate": 50,
-  "parties": 517
+  "parties": 427
  },
  "sur_champion": null,
- "parties_sur_champion": 0,
+ "parties_sur_champion": 2,
  "general": {
-  "parties": 5,
+  "parties": 20,
   "depart": {
-   "valeur": "top",
-   "fois": 3,
-   "sur": 5
+   "valeur": "bot",
+   "fois": 12,
+   "sur": 20
   },
   "buff": {
    "valeur": "bleu",
-   "fois": 5,
-   "sur": 5
+   "fois": 18,
+   "sur": 20
   },
   "premier_gank": {
-   "valeur": "top",
-   "fois": 3,
-   "sur": 5
+   "valeur": "mid",
+   "fois": 13,
+   "sur": 20
   },
-  "premier_gank_min": 3,
+  "premier_gank_min": 2,
   "lanes_gankees": [
-   "top",
+   "mid",
    "bot",
-   "mid"
+   "top"
   ],
   "invade_tot": {
-   "fois": 1,
-   "sur": 5
+   "fois": 2,
+   "sur": 20
   },
-  "minutes_chez_eux": 0.4,
-  "premier_retour": null,
+  "minutes_chez_eux": 0.5,
+  "premier_retour": 8.0,
   "premier_objectif": {
-   "valeur": "dragon",
-   "fois": 3,
-   "sur": 5
+   "valeur": "larves",
+   "fois": 11,
+   "sur": 20
   },
-  "premier_objectif_min": 7.0,
-  "crabes": 4.0,
-  "contre_jungle": 15.0,
-  "ka_avant_10": 2.2,
-  "camps_10": 61.6,
-  "winrate": 0
+  "premier_objectif_min": 8.9,
+  "crabes": 4.5,
+  "contre_jungle": 8.0,
+  "ka_avant_10": 2.5,
+  "camps_10": 61.0,
+  "winrate": 55
  },
  "pool": [
   {
-   "champion": "Xin Zhao",
+   "champion": "Cho'Gath",
+   "parties": 6,
+   "winrate": 83
+  },
+  {
+   "champion": "Jax",
+   "parties": 5,
+   "winrate": 40
+  },
+  {
+   "champion": "Maître Yi",
+   "parties": 4,
+   "winrate": 50
+  },
+  {
+   "champion": "Warwick",
    "parties": 2,
-   "winrate": 0
-  },
-  {
-   "champion": "FiddleSticks",
-   "parties": 1,
-   "winrate": 0
-  },
-  {
-   "champion": "Garen",
-   "parties": 1,
-   "winrate": 0
-  },
-  {
-   "champion": "Sylas",
-   "parties": 1,
-   "winrate": 0
+   "winrate": 50
   }
  ],
  "serie": {
   "victoires": false,
-  "nombre": 5
+  "nombre": 1
  }
 }
