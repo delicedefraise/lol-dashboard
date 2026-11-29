@@ -38,6 +38,7 @@ Dashboard personnel League of Legends de deux joueurs : **Caps75#EUW** (le propr
   2. `python scripts/texte_debrief.py a-rediger 6` : affiche les règles du coach, le format JSON et l'analyse des parties sans avis
   3. Claude Code écrit les avis (en respectant `SYSTEME` et `SCHEMA` de `debrief.py`) dans un fichier JSON `{match_id: {...}}` du scratchpad, puis `python scripts/texte_debrief.py ecrire FICHIER.json`
   4. Commit + push de `debriefs.js`
+  - Pièges : `fenetres_gank[].pris` veut dire que le jungler est allé sur la lane, pas que le gank a réussi (écrire « gank tenté »). On ne sait pas de quel côté de la carte joue l'équipe : « la jungle rouge côté top », jamais « ta jungle ». `allies_proches` est peu fiable.
 - **Méta** : `python scripts/fetch_meta.py` (~15-20 min, ~520 appels). Lancé aussi chaque jour par la tâche.
 - **Tester le site** : `python -m http.server 8765` dans le dossier, aperçu en taille téléphone (375 px) **et** ordinateur. Vérifier les scripts avec `node --check` (extraire chaque `<script>` inline) : une apostrophe non échappée a déjà cassé une carte.
 - Sur Windows, Python peut manquer de certificats racine : les scripts utilisent `certifi` s'il est installé. `python -I` ignore `PYTHONIOENCODING` : éviter les caractères spéciaux (✓) dans les `print`.
