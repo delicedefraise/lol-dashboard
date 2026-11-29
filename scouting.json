@@ -1,88 +1,88 @@
 {
- "maj": "2026-11-27T21:37:59.336354+00:00",
+ "maj": "2026-11-29T14:59:58.914367+00:00",
  "statut": "ok",
  "compte": "SPACFR#EUW",
  "partie": {
-  "id": 8058988186,
-  "debut": 1795815292474,
+  "id": 8060594929,
+  "debut": 1795964334661,
   "file": 420
  },
- "champion": "Fizz",
- "cle_champion": "Fizz",
+ "champion": "Nocturne",
+ "cle_champion": "Nocturne",
  "rang": {
   "tier": "Or",
-  "division": "III",
-  "lp": 36,
-  "winrate": 49,
-  "parties": 701
+  "division": "IV",
+  "lp": 0,
+  "winrate": 50,
+  "parties": 517
  },
  "sur_champion": null,
- "parties_sur_champion": 1,
+ "parties_sur_champion": 0,
  "general": {
-  "parties": 20,
+  "parties": 5,
   "depart": {
-   "valeur": "bot",
-   "fois": 12,
-   "sur": 20
+   "valeur": "top",
+   "fois": 3,
+   "sur": 5
   },
   "buff": {
    "valeur": "bleu",
-   "fois": 12,
-   "sur": 20
+   "fois": 5,
+   "sur": 5
   },
   "premier_gank": {
-   "valeur": "bot",
-   "fois": 12,
-   "sur": 20
+   "valeur": "top",
+   "fois": 3,
+   "sur": 5
   },
-  "premier_gank_min": 2.0,
+  "premier_gank_min": 3,
   "lanes_gankees": [
-   "bot",
    "top",
+   "bot",
    "mid"
   ],
   "invade_tot": {
-   "fois": 7,
-   "sur": 20
+   "fois": 1,
+   "sur": 5
   },
-  "minutes_chez_eux": 0.5,
-  "premier_retour": 8,
+  "minutes_chez_eux": 0.4,
+  "premier_retour": null,
   "premier_objectif": {
-   "valeur": "larves",
-   "fois": 13,
-   "sur": 20
+   "valeur": "dragon",
+   "fois": 3,
+   "sur": 5
   },
-  "premier_objectif_min": 8.8,
-  "crabes": 4.8,
-  "contre_jungle": 8.8,
-  "ka_avant_10": 2.0,
-  "camps_10": 66.2,
-  "winrate": 50
+  "premier_objectif_min": 7.0,
+  "crabes": 4.0,
+  "contre_jungle": 15.0,
+  "ka_avant_10": 2.2,
+  "camps_10": 61.6,
+  "winrate": 0
  },
  "pool": [
   {
-   "champion": "Talon",
-   "parties": 6,
-   "winrate": 83
-  },
-  {
-   "champion": "Pantheon",
+   "champion": "Xin Zhao",
    "parties": 2,
    "winrate": 0
   },
   {
-   "champion": "Wukong",
-   "parties": 2,
-   "winrate": 50
+   "champion": "FiddleSticks",
+   "parties": 1,
+   "winrate": 0
   },
   {
-   "champion": "Bel'Veth",
-   "parties": 2,
-   "winrate": 50
+   "champion": "Garen",
+   "parties": 1,
+   "winrate": 0
+  },
+  {
+   "champion": "Sylas",
+   "parties": 1,
+   "winrate": 0
   }
  ],
  "serie": {
   "victoires": false,
-  "nombre": 3
+  "nombre": 5
  }
 }
