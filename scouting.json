@@ -1,10 +1,10 @@
 {
- "maj": "2026-11-29T16:50:12.397429+00:00",
+ "maj": "2026-11-29T17:39:58.909882+00:00",
  "statut": "ok",
  "compte": "SPACFR#EUW",
  "partie": {
-  "id": 8060721966,
-  "debut": 1795970973334,
+  "id": 8060778162,
+  "debut": 1795973937798,
   "file": 420
  },
  "champion": "Vi",
@@ -12,117 +12,117 @@
  "rang": {
   "tier": "Or",
   "division": "IV",
-  "lp": 50,
-  "winrate": 58,
-  "parties": 53
+  "lp": 96,
+  "winrate": 51,
+  "parties": 95
  },
  "sur_champion": {
-  "parties": 13,
+  "parties": 9,
   "depart": {
    "valeur": "top",
-   "fois": 7,
-   "sur": 13
+   "fois": 9,
+   "sur": 9
   },
   "buff": {
    "valeur": "bleu",
-   "fois": 12,
-   "sur": 13
-  },
-  "premier_gank": {
-   "valeur": "mid",
-   "fois": 5,
-   "sur": 13
-  },
-  "premier_gank_min": 2,
-  "lanes_gankees": [
-   "bot",
-   "mid",
-   "top"
-  ],
-  "invade_tot": {
-   "fois": 1,
-   "sur": 13
-  },
-  "minutes_chez_eux": 0.2,
-  "premier_retour": 10,
-  "premier_objectif": {
-   "valeur": "larves",
    "fois": 8,
-   "sur": 13
-  },
-  "premier_objectif_min": 9.3,
-  "crabes": 2.5,
-  "contre_jungle": 9.8,
-  "ka_avant_10": 2.6,
-  "camps_10": 58.3,
-  "winrate": 69
- },
- "parties_sur_champion": 13,
- "general": {
-  "parties": 16,
-  "depart": {
-   "valeur": "top",
-   "fois": 8,
-   "sur": 16
-  },
-  "buff": {
-   "valeur": "bleu",
-   "fois": 14,
-   "sur": 16
+   "sur": 9
   },
   "premier_gank": {
    "valeur": "bot",
-   "fois": 6,
-   "sur": 16
+   "fois": 4,
+   "sur": 9
   },
   "premier_gank_min": 3.0,
   "lanes_gankees": [
-   "bot",
    "top",
+   "mid",
+   "bot"
+  ],
+  "invade_tot": {
+   "fois": 1,
+   "sur": 9
+  },
+  "minutes_chez_eux": 0.1,
+  "premier_retour": 7,
+  "premier_objectif": {
+   "valeur": "dragon",
+   "fois": 4,
+   "sur": 9
+  },
+  "premier_objectif_min": 6.6,
+  "crabes": 3.7,
+  "contre_jungle": 9.1,
+  "ka_avant_10": 2.9,
+  "camps_10": 55.6,
+  "winrate": 56
+ },
+ "parties_sur_champion": 9,
+ "general": {
+  "parties": 20,
+  "depart": {
+   "valeur": "top",
+   "fois": 15,
+   "sur": 20
+  },
+  "buff": {
+   "valeur": "bleu",
+   "fois": 10,
+   "sur": 20
+  },
+  "premier_gank": {
+   "valeur": "bot",
+   "fois": 9,
+   "sur": 20
+  },
+  "premier_gank_min": 3,
+  "lanes_gankees": [
+   "top",
+   "bot",
    "mid"
   ],
   "invade_tot": {
    "fois": 1,
-   "sur": 16
+   "sur": 20
   },
-  "minutes_chez_eux": 0.2,
+  "minutes_chez_eux": 0.3,
   "premier_retour": 10,
   "premier_objectif": {
-   "valeur": "larves",
-   "fois": 10,
-   "sur": 16
+   "valeur": "dragon",
+   "fois": 11,
+   "sur": 20
   },
-  "premier_objectif_min": 9.1,
-  "crabes": 2.6,
-  "contre_jungle": 10.9,
-  "ka_avant_10": 2.9,
-  "camps_10": 58.1,
-  "winrate": 62
+  "premier_objectif_min": 7.0,
+  "crabes": 3.5,
+  "contre_jungle": 7.8,
+  "ka_avant_10": 2.1,
+  "camps_10": 57.6,
+  "winrate": 45
  },
  "pool": [
   {
    "champion": "Vi",
-   "parties": 13,
-   "winrate": 69
+   "parties": 9,
+   "winrate": 56
   },
   {
-   "champion": "Rammus",
+   "champion": "Volibear",
+   "parties": 5,
+   "winrate": 0
+  },
+  {
+   "champion": "Nocturne",
+   "parties": 4,
+   "winrate": 75
+  },
+  {
+   "champion": "Jarvan IV",
    "parties": 1,
    "winrate": 100
-  },
-  {
-   "champion": "Gwen",
-   "parties": 1,
-   "winrate": 0
-  },
-  {
-   "champion": "Zac",
-   "parties": 1,
-   "winrate": 0
   }
  ],
  "serie": {
   "victoires": true,
-  "nombre": 7
+  "nombre": 3
  }
 }
