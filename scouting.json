@@ -1,88 +1,128 @@
 {
- "maj": "2026-11-29T16:10:25.043180+00:00",
+ "maj": "2026-11-29T16:50:12.397429+00:00",
  "statut": "ok",
  "compte": "SPACFR#EUW",
  "partie": {
-  "id": 8060671138,
-  "debut": 1795968572510,
+  "id": 8060721966,
+  "debut": 1795970973334,
   "file": 420
  },
- "champion": "Warwick",
- "cle_champion": "Warwick",
+ "champion": "Vi",
+ "cle_champion": "Vi",
  "rang": {
   "tier": "Or",
-  "division": "III",
-  "lp": 85,
-  "winrate": 50,
-  "parties": 427
+  "division": "IV",
+  "lp": 50,
+  "winrate": 58,
+  "parties": 53
  },
- "sur_champion": null,
- "parties_sur_champion": 2,
- "general": {
-  "parties": 20,
+ "sur_champion": {
+  "parties": 13,
   "depart": {
-   "valeur": "bot",
-   "fois": 12,
-   "sur": 20
+   "valeur": "top",
+   "fois": 7,
+   "sur": 13
   },
   "buff": {
    "valeur": "bleu",
-   "fois": 18,
-   "sur": 20
+   "fois": 12,
+   "sur": 13
   },
   "premier_gank": {
    "valeur": "mid",
-   "fois": 13,
-   "sur": 20
+   "fois": 5,
+   "sur": 13
   },
   "premier_gank_min": 2,
   "lanes_gankees": [
-   "mid",
    "bot",
+   "mid",
    "top"
   ],
   "invade_tot": {
-   "fois": 2,
-   "sur": 20
+   "fois": 1,
+   "sur": 13
   },
-  "minutes_chez_eux": 0.5,
-  "premier_retour": 8.0,
+  "minutes_chez_eux": 0.2,
+  "premier_retour": 10,
   "premier_objectif": {
    "valeur": "larves",
-   "fois": 11,
-   "sur": 20
+   "fois": 8,
+   "sur": 13
   },
-  "premier_objectif_min": 8.9,
-  "crabes": 4.5,
-  "contre_jungle": 8.0,
-  "ka_avant_10": 2.5,
-  "camps_10": 61.0,
-  "winrate": 55
+  "premier_objectif_min": 9.3,
+  "crabes": 2.5,
+  "contre_jungle": 9.8,
+  "ka_avant_10": 2.6,
+  "camps_10": 58.3,
+  "winrate": 69
+ },
+ "parties_sur_champion": 13,
+ "general": {
+  "parties": 16,
+  "depart": {
+   "valeur": "top",
+   "fois": 8,
+   "sur": 16
+  },
+  "buff": {
+   "valeur": "bleu",
+   "fois": 14,
+   "sur": 16
+  },
+  "premier_gank": {
+   "valeur": "bot",
+   "fois": 6,
+   "sur": 16
+  },
+  "premier_gank_min": 3.0,
+  "lanes_gankees": [
+   "bot",
+   "top",
+   "mid"
+  ],
+  "invade_tot": {
+   "fois": 1,
+   "sur": 16
+  },
+  "minutes_chez_eux": 0.2,
+  "premier_retour": 10,
+  "premier_objectif": {
+   "valeur": "larves",
+   "fois": 10,
+   "sur": 16
+  },
+  "premier_objectif_min": 9.1,
+  "crabes": 2.6,
+  "contre_jungle": 10.9,
+  "ka_avant_10": 2.9,
+  "camps_10": 58.1,
+  "winrate": 62
  },
  "pool": [
   {
-   "champion": "Cho'Gath",
-   "parties": 6,
-   "winrate": 83
+   "champion": "Vi",
+   "parties": 13,
+   "winrate": 69
   },
   {
-   "champion": "Jax",
-   "parties": 5,
-   "winrate": 40
+   "champion": "Rammus",
+   "parties": 1,
+   "winrate": 100
   },
   {
-   "champion": "Maître Yi",
-   "parties": 4,
-   "winrate": 50
+   "champion": "Gwen",
+   "parties": 1,
+   "winrate": 0
   },
   {
-   "champion": "Warwick",
-   "parties": 2,
-   "winrate": 50
+   "champion": "Zac",
+   "parties": 1,
+   "winrate": 0
   }
  ],
  "serie": {
-  "victoires": false,
-  "nombre": 1
+  "victoires": true,
+  "nombre": 7
  }
 }
