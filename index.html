@@ -2634,7 +2634,7 @@ window.DD = { v: null, champ: {}, item: {}, cid: {} };
   dash.draw('scouting', (box) => {
     box.replaceChildren();
     if (!SC || SC.statut === 'vide') { box.appendChild(mk2('p', 'lx-vide', 'Aucun scouting pour l’instant. Lance-le pendant ta prochaine champ select.')); return; }
-    if (SC.statut !== 'ok') { box.appendChild(mk2('p', 'lx-vide', 'Dernier essai (' + depuis(SC.maj) + ') : ' + (SC.statut === 'pas de partie' ? 'aucune partie en cours trouvée. Relance une fois sur l’écran de chargement.' : 'pas de jungler en face.'))); return; }
+    if (SC.statut !== 'ok') { box.appendChild(mk2('p', 'lx-vide', 'Dernier essai (' + depuis(SC.maj) + ') : ' + (SC.statut === 'pas de partie' ? 'aucune partie en cours trouvée. Relance une fois sur l’écran de chargement.' : SC.statut === 'joueur masqué' ? 'le jungler adverse' + (SC.cle_champion ? ' (' + SC.cle_champion + ')' : '') + ' a un profil masqué par Riot, impossible de voir ses parties.' : 'pas de jungler en face.'))); return; }
     const wrap = mk2('div', 'lx-sc');
     const g = SC.sur_champion || SC.general;
     const tete = mk2('div', 'lx-sc-tete'); const t = mk2('div');

@@ -203,9 +203,18 @@ def main():
         if not jg:
             json.dump({"maj": dt.datetime.now(dt.timezone.utc).isoformat(), "statut": "pas de jungler", "compte": a.compte}, open(SORTIE, "w", encoding="utf-8"), ensure_ascii=False)
             sys.exit("Pas de Châtiment en face : pas de jungler à analyser.")
-        puuid, champ = jg["puuid"], nom_par_cle.get(jg["championId"])
+        puuid, champ = jg.get("puuid"), nom_par_cle.get(jg["championId"])
         partie = {"id": g.get("gameId"), "debut": g.get("gameStartTime"), "file": g.get("gameQueueConfigId")}
         print("Jungler adverse :", champ)
+        if not puuid and "#" in (jg.get("riotId") or ""):
+            acc = api.compte(jg["riotId"])
+            puuid = acc and acc.get("puuid")
+        if not puuid:
+            # Profil masqué par Riot (mode anonyme) : l'API spectateur ne donne pas son identifiant.
+            json.dump({"maj": dt.datetime.now(dt.timezone.utc).isoformat(), "statut": "joueur masqué", "compte": a.compte,
+                       "partie": partie, "cle_champion": champ}, open(SORTIE, "w", encoding="utf-8"), ensure_ascii=False)
+            print("Profil du jungler adverse masqué par Riot : analyse impossible.")
+            return
 
     res = analyser_jungler(api, dd, puuid, champ, cache)
     sortie = {"maj": dt.datetime.now(dt.timezone.utc).isoformat(), "statut": "ok", "compte": a.compte if not a.test else a.test,
