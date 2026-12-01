@@ -1,88 +1,88 @@
 {
- "maj": "2026-12-01T21:14:05.029292+00:00",
+ "maj": "2026-12-01T21:35:23.861410+00:00",
  "statut": "ok",
  "compte": "SPACFR#EUW",
  "partie": {
-  "id": 8062842096,
-  "debut": 1796159571890,
+  "id": 8062873885,
+  "debut": 1796160863646,
   "file": 420
  },
- "champion": "Rek'Sai",
- "cle_champion": "RekSai",
+ "champion": "Lillia",
+ "cle_champion": "Lillia",
  "rang": {
   "tier": "Or",
   "division": "III",
-  "lp": 1,
+  "lp": 41,
   "winrate": 50,
-  "parties": 640
+  "parties": 2081
  },
  "sur_champion": null,
- "parties_sur_champion": 1,
+ "parties_sur_champion": 3,
  "general": {
-  "parties": 20,
+  "parties": 18,
   "depart": {
-   "valeur": "bot",
-   "fois": 10,
-   "sur": 20
+   "valeur": "top",
+   "fois": 13,
+   "sur": 18
   },
   "buff": {
    "valeur": "rouge",
-   "fois": 17,
-   "sur": 20
+   "fois": 10,
+   "sur": 18
   },
   "premier_gank": {
    "valeur": "top",
-   "fois": 11,
-   "sur": 20
+   "fois": 7,
+   "sur": 18
   },
-  "premier_gank_min": 3,
+  "premier_gank_min": 4,
   "lanes_gankees": [
    "top",
    "bot",
    "mid"
   ],
   "invade_tot": {
-   "fois": 3,
-   "sur": 20
+   "fois": 2,
+   "sur": 18
   },
-  "minutes_chez_eux": 0.5,
-  "premier_retour": 12.0,
+  "minutes_chez_eux": 0.6,
+  "premier_retour": 7.5,
   "premier_objectif": {
-   "valeur": "larves",
-   "fois": 11,
-   "sur": 20
+   "valeur": "dragon",
+   "fois": 9,
+   "sur": 18
   },
-  "premier_objectif_min": 8.5,
-  "crabes": 3.6,
-  "contre_jungle": 8.4,
+  "premier_objectif_min": 8.9,
+  "crabes": 3.9,
+  "contre_jungle": 7.7,
   "ka_avant_10": 1.9,
-  "camps_10": 67.8,
-  "winrate": 70
+  "camps_10": 64.2,
+  "winrate": 61
  },
  "pool": [
   {
-   "champion": "Bel'Veth",
-   "parties": 10,
-   "winrate": 80
+   "champion": "Ambessa",
+   "parties": 6,
+   "winrate": 67
   },
   {
    "champion": "Lillia",
-   "parties": 2,
-   "winrate": 100
+   "parties": 3,
+   "winrate": 67
   },
   {
-   "champion": "Sion",
-   "parties": 2,
-   "winrate": 50
+   "champion": "Rammus",
+   "parties": 3,
+   "winrate": 67
   },
   {
-   "champion": "Elise",
+   "champion": "Cho'Gath",
    "parties": 1,
    "winrate": 100
   }
  ],
  "serie": {
   "victoires": true,
-  "nombre": 5
+  "nombre": 1
  }
 }
