@@ -1,78 +1,38 @@
 {
- "maj": "2026-11-29T17:39:58.909882+00:00",
+ "maj": "2026-12-01T21:14:05.029292+00:00",
  "statut": "ok",
  "compte": "SPACFR#EUW",
  "partie": {
-  "id": 8060778162,
-  "debut": 1795973937798,
+  "id": 8062842096,
+  "debut": 1796159571890,
   "file": 420
  },
- "champion": "Vi",
- "cle_champion": "Vi",
+ "champion": "Rek'Sai",
+ "cle_champion": "RekSai",
  "rang": {
   "tier": "Or",
-  "division": "IV",
-  "lp": 96,
-  "winrate": 51,
-  "parties": 95
+  "division": "III",
+  "lp": 1,
+  "winrate": 50,
+  "parties": 640
  },
- "sur_champion": {
-  "parties": 9,
-  "depart": {
-   "valeur": "top",
-   "fois": 9,
-   "sur": 9
-  },
-  "buff": {
-   "valeur": "bleu",
-   "fois": 8,
-   "sur": 9
-  },
-  "premier_gank": {
-   "valeur": "bot",
-   "fois": 4,
-   "sur": 9
-  },
-  "premier_gank_min": 3.0,
-  "lanes_gankees": [
-   "top",
-   "mid",
-   "bot"
-  ],
-  "invade_tot": {
-   "fois": 1,
-   "sur": 9
-  },
-  "minutes_chez_eux": 0.1,
-  "premier_retour": 7,
-  "premier_objectif": {
-   "valeur": "dragon",
-   "fois": 4,
-   "sur": 9
-  },
-  "premier_objectif_min": 6.6,
-  "crabes": 3.7,
-  "contre_jungle": 9.1,
-  "ka_avant_10": 2.9,
-  "camps_10": 55.6,
-  "winrate": 56
- },
- "parties_sur_champion": 9,
+ "sur_champion": null,
+ "parties_sur_champion": 1,
  "general": {
   "parties": 20,
   "depart": {
-   "valeur": "top",
-   "fois": 15,
-   "sur": 20
-  },
-  "buff": {
-   "valeur": "bleu",
+   "valeur": "bot",
    "fois": 10,
    "sur": 20
   },
+  "buff": {
+   "valeur": "rouge",
+   "fois": 17,
+   "sur": 20
+  },
   "premier_gank": {
-   "valeur": "bot",
-   "fois": 9,
+   "valeur": "top",
+   "fois": 11,
    "sur": 20
   },
   "premier_gank_min": 3,
@@ -82,47 +42,47 @@
    "mid"
   ],
   "invade_tot": {
-   "fois": 1,
+   "fois": 3,
    "sur": 20
   },
-  "minutes_chez_eux": 0.3,
-  "premier_retour": 10,
+  "minutes_chez_eux": 0.5,
+  "premier_retour": 12.0,
   "premier_objectif": {
-   "valeur": "dragon",
+   "valeur": "larves",
    "fois": 11,
    "sur": 20
   },
-  "premier_objectif_min": 7.0,
-  "crabes": 3.5,
-  "contre_jungle": 7.8,
-  "ka_avant_10": 2.1,
-  "camps_10": 57.6,
-  "winrate": 45
+  "premier_objectif_min": 8.5,
+  "crabes": 3.6,
+  "contre_jungle": 8.4,
+  "ka_avant_10": 1.9,
+  "camps_10": 67.8,
+  "winrate": 70
  },
  "pool": [
   {
-   "champion": "Vi",
-   "parties": 9,
-   "winrate": 56
+   "champion": "Bel'Veth",
+   "parties": 10,
+   "winrate": 80
   },
   {
-   "champion": "Volibear",
-   "parties": 5,
-   "winrate": 0
+   "champion": "Lillia",
+   "parties": 2,
+   "winrate": 100
   },
   {
-   "champion": "Nocturne",
-   "parties": 4,
-   "winrate": 75
+   "champion": "Sion",
+   "parties": 2,
+   "winrate": 50
   },
   {
-   "champion": "Jarvan IV",
+   "champion": "Elise",
    "parties": 1,
    "winrate": 100
   }
  ],
  "serie": {
   "victoires": true,
-  "nombre": 3
+  "nombre": 5
  }
 }
